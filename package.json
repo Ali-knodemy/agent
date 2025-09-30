@@ -1,0 +1,12 @@
+{
+  "name": "zoom-agent",
+  "version": "1.0.0",
+  "description": "AI Zoom agent runner",
+  "main": "agent_launcher.js",
+  "scripts": {
+    "start": "node agent_launcher.js"
+  },
+  "dependencies": {
+    "puppeteer": "^23.7.0"
+  }
+}
